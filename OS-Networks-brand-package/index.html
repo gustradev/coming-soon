@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OSS Networks — Coming Soon</title>
+  <meta name="description" content="Website resmi kami sedang dipersiapkan. OSS Networks hadir untuk mendukung konektivitas internet desa, jaringan, dan solusi digital yang lebih stabil dan modern." />
+  <meta name="keywords" content="OSS Networks, konektivitas desa, village internet, Bali ISP, network infrastructure" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://ossnetworks.id/" />
+  <meta property="og:title" content="OSS Networks — Coming Soon" />
+  <meta property="og:description" content="Website resmi kami sedang dipersiapkan. OSS Networks hadir untuk mendukung konektivitas internet desa, jaringan, dan solusi digital yang lebih stabil dan modern." />
+  <meta property="og:image" content="os-networks-icon-square-512.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OSS Networks — Coming Soon" />
+  <meta name="twitter:description" content="Website resmi kami sedang dipersiapkan. OSS Networks hadir untuk mendukung konektivitas internet desa, jaringan, dan solusi digital yang lebih stabil dan modern." />
+  <meta name="twitter:image" content="os-networks-icon-square-512.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "OSS Networks",
+        "url": "https://ossnetworks.id/",
+        "logo": "os-networks-icon-square-512.png",
+        "contactPoint": [{ "@type": "ContactPoint", "contactType": "customer support", "email": "hello@ossnetworks.id" }]
+      },
+      {
+        "@type": "WebSite",
+        "name": "OSS Networks",
+        "url": "https://ossnetworks.id/"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- header removed to avoid duplicate logo; branding in hero visual -->
+
+  <main class="hero" role="main">
+    <div class="bg-bubbles" aria-hidden="true">
+      <span class="bubble b1"></span>
+      <span class="bubble b2"></span>
+      <span class="bubble b3"></span>
+    </div>
+    <div class="lang-toggle" role="navigation" aria-label="language">
+      <button class="lang-btn" data-lang="id">ID</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <svg class="connectivity-overlay" aria-hidden="true" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+      <g stroke="rgba(34,11,11,0.06)" stroke-width="1" fill="none">
+        <line x1="40" y1="320" x2="200" y2="260"></line>
+        <line x1="200" y1="260" x2="340" y2="300"></line>
+        <line x1="120" y1="200" x2="300" y2="160"></line>
+      </g>
+      <g fill="rgba(198,40,40,0.12)">
+        <circle cx="40" cy="320" r="4"></circle>
+        <circle cx="200" cy="260" r="5"></circle>
+        <circle cx="340" cy="300" r="4"></circle>
+        <circle cx="120" cy="200" r="3.5"></circle>
+        <circle cx="300" cy="160" r="4"></circle>
+      </g>
+    </svg>
+
+    <div class="wrap hero-inner">
+      <div class="hero-left reveal" data-delay="0">
+        <p class="eyebrow" data-i18n="brand">OSS NETWORKS</p>
+        <div class="coming-soon" data-i18n="comingSoon">Segera Hadir</div>
+        <h1 data-i18n="headline">We’re Building Bali’s Next Village Connectivity Experience.</h1>
+        <p class="sub" data-i18n="sub">Website resmi kami sedang dipersiapkan. OSS Networks hadir untuk mendukung konektivitas internet desa, jaringan, dan solusi digital yang lebih stabil dan modern.</p>
+
+        <div class="cta-row">
+          <button id="open-modal" class="open-modal-btn btn btn-primary" data-i18n="openCta">Get Info</button>
+        </div>
+      </div>
+
+      <div class="hero-right reveal" aria-hidden="true" data-delay="120">
+        <div class="visual-shape">
+          <img class="brand-logo" src="os-networks-logo-horizontal-transparent-1600w.webp" alt="OSS Networks" />
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <small>© OSS Networks — Bali, Indonesia · <a href="mailto:hello@ossnetworks.id">hello@ossnetworks.id</a></small>
+    </div>
+  </footer>
+
+  <!-- Soft modal for Get Info -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+      <h2 id="modal-title" data-i18n="modalTitle">Get Info</h2>
+      <p class="modal-sub" data-i18n="modalSub">Isi data jika ingin diberitahu saat website resmi live.</p>
+
+      <form id="notify-form" class="modal-form" action="save_lead.php" method="post" novalidate>
+        <label class="field">
+          <span data-i18n="formNameLabel">Nama</span>
+          <input type="text" name="name" placeholder="Nama lengkap" autocomplete="name" required />
+        </label>
+        <label class="field">
+          <span data-i18n="formEmailLabel">Email</span>
+          <input type="email" name="email" placeholder="nama@domain.com" autocomplete="email" required />
+        </label>
+        <label class="field">
+          <span data-i18n="formWhatsappLabel">WhatsApp <em>opsional</em></span>
+          <input type="tel" name="whatsapp" placeholder="08xxxxxxxxxx" autocomplete="tel" inputmode="tel" />
+        </label>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="submitBtn">Get Info</button>
+        </div>
+      </form>
+
+      <div id="notify-feedback" class="notify-feedback" aria-live="polite"></div>
+
+      <div class="skeleton-overlay" id="skeleton-overlay" aria-hidden="true">
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line short"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
